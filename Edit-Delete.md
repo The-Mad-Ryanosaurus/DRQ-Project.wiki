@@ -4,4 +4,6 @@ You can Edit and Delete Pokemon by clicking on the buttons. For Example Gastly i
 
 ![image](https://user-images.githubusercontent.com/94619708/210838423-9174d514-ea2b-4d9a-b90c-f00398e0be73.png)
 
+You can also remove a pokemon from the database by clicking delete
+
 
